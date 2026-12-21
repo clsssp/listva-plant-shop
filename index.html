@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Листва — растения, которые делают дом счастливее. Каталог комнатных растений и советы по уходу.">
+  <title>Листва — ваш маленький зелёный мир</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Листва — главная">лист<span>ва.</span></a>
+    <nav class="main-nav" aria-label="Главная навигация">
+      <a href="#home">Главная</a><a href="#benefits">О нас</a><a href="#catalog">Каталог</a><a href="#care">Уход</a><a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="focus-search" aria-label="Найти растение"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <button class="icon-button" id="show-favorites" aria-label="Избранное"><svg viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.2-8.8 11-8.8 11S3.2 14 3.2 8.8A4.8 4.8 0 0 1 12 6.2a4.8 4.8 0 0 1 8.8 2.6Z"/></svg></button>
+      <button class="icon-button" id="show-cart" aria-label="Корзина"><svg viewBox="0 0 24 24"><path d="M4 8h16l-1 13H5L4 8Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg><span class="counter" id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> ВАШ МАЛЕНЬКИЙ ЗЕЛЁНЫЙ МИР</p>
+        <h1>Пусть дома<br>расцветает <em>жизнь</em></h1>
+        <p class="hero-description">Комнатные растения, которые наполняют пространство уютом. Найдите своего зелёного друга — мы поможем с выбором и уходом.</p>
+        <div class="hero-actions"><a class="primary-button" href="#catalog">Выбрать растение <span>↗</span></a><a class="text-link" href="#benefits">Почему «Листва»?</a></div>
+        <div class="hero-note"><span class="note-avatars">✿　❋　✽</span><span>Более 1 200 счастливых домов</span></div>
+      </div>
+      <div class="hero-art" aria-label="Иллюстрация комнатного растения">
+        <div class="hero-circle"></div><div class="hero-tag">grow<br>with love</div>
+        <svg viewBox="0 0 440 500" class="hero-plant" role="img" aria-label="Большое зелёное растение в керамическом горшке">
+          <ellipse cx="225" cy="455" rx="150" ry="20" fill="#c6d3bf" opacity=".55"/>
+          <path d="M220 390 Q200 230 95 95 M220 390 Q225 190 210 45 M220 390 Q270 190 350 105 M220 390 Q300 260 390 230 M220 390 Q150 250 65 235" fill="none" stroke="#416c4a" stroke-width="8" stroke-linecap="round"/>
+          <path d="M95 95C10 55 18 165 105 205C140 160 135 118 95 95Z" fill="#78a77a"/><path d="M210 45C135 95 150 185 215 225C275 165 270 85 210 45Z" fill="#5f9469"/>
+          <path d="M350 105C265 75 250 165 260 215C330 220 375 175 350 105Z" fill="#91b58b"/><path d="M390 230C310 170 260 235 260 285C325 330 380 295 390 230Z" fill="#6e9e70"/>
+          <path d="M65 235C5 185 0 285 75 330C120 300 110 255 65 235Z" fill="#a2bd92"/><path d="M150 275C80 245 65 330 110 365C160 355 175 315 150 275Z" fill="#4f805b"/>
+          <path d="M220 390L220 225M95 95L220 390M350 105L220 390" stroke="#c9ddc4" stroke-width="2" fill="none"/>
+          <g class="hero-pot"><path d="M155 385H285L270 470Q220 492 170 470Z" fill="#d58f79"/><path d="M145 375H295V397H145Z" fill="#bd7868"/><path d="M180 420Q220 435 260 420" stroke="#edb49e" stroke-width="4" fill="none"/></g>
+          <g fill="#e8a4b2"><circle cx="55" cy="150" r="7"/><ellipse cx="55" cy="132" rx="7" ry="13"/><ellipse cx="55" cy="168" rx="7" ry="13"/><ellipse cx="37" cy="150" rx="13" ry="7"/><ellipse cx="73" cy="150" rx="13" ry="7"/></g>
+        </svg>
+        <span class="sparkle s1">✳</span><span class="sparkle s2">✧</span>
+      </div>
+      <div class="hero-bottom"><span>ПРОСТРАНСТВО ДЛЯ РОСТА</span><span>↓ ЛИСТАЙТЕ</span></div>
+    </section>
+
+    <section class="benefits section-wrap" id="benefits">
+      <div class="section-kicker">ЗАБОТА В КАЖДОМ ЛИСТЕ</div>
+      <div class="section-heading"><div><h2>Зелёная жизнь<br><em>без сложностей</em></h2></div><p>Мы верим, что растения делают повседневность лучше. Поэтому продумали всё, чтобы знакомство с ними было лёгким и приятным.</p></div>
+      <div class="benefit-grid">
+        <article class="benefit-card"><span class="benefit-icon">✿</span><span class="card-number"></span><h3>Отобранные растения</h3><p>Здоровые и красивые растения, которые мы выбираем с любовью.</p></article>
+        <article class="benefit-card featured"><span class="benefit-icon">♧</span><span class="card-number"></span><h3>Понятный уход</h3><p>К каждому растению — простые рекомендации, чтобы оно радовало вас долго.</p></article>
+        <article class="benefit-card"><span class="benefit-icon">♡</span><span class="card-number"></span><h3>Бережная доставка</h3><p>Упаковываем так, чтобы ваш зелёный друг приехал в отличном настроении.</p></article>
+      </div>
+    </section>
+
+    <section class="catalog-section section-wrap" id="catalog">
+      <div class="section-kicker">НАЙДИТЕ СВОЁ РАСТЕНИЕ</div>
+      <div class="section-heading catalog-heading"><div><h2>Маленькие <em>соседи</em></h2><p>Выберите растение, которое подходит именно вам</p></div><label class="search-box"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="search-input" type="search" placeholder="Поиск растения..." aria-label="Поиск растения"></label></div>
+      <div class="catalog-layout">
+        <aside class="filters" aria-label="Фильтры каталога">
+          <div class="filter-heading"><h3>Фильтры</h3><button id="reset-filters" class="reset-button">Сбросить ↺</button></div>
+          <fieldset class="filter-group"><legend>Категория</legend><label><input type="checkbox" name="category" value="Комнатное">Комнатные</label><label><input type="checkbox" name="category" value="Садовое">Садовые</label><label><input type="checkbox" name="category" value="Цветущее">Цветущие</label><label><input type="checkbox" name="category" value="Декоративное">Декоративные</label></fieldset>
+          <fieldset class="filter-group"><legend>Освещение</legend><label><input type="checkbox" name="light" value="Солнце">Солнце</label><label><input type="checkbox" name="light" value="Полутень">Полутень</label><label><input type="checkbox" name="light" value="Тень">Тень</label></fieldset>
+          <fieldset class="filter-group"><legend>Уход</legend><label><input type="checkbox" name="care" value="Простой">Простой</label><label><input type="checkbox" name="care" value="Средний">Средний</label><label><input type="checkbox" name="care" value="Сложный">Сложный</label></fieldset>
+          <fieldset class="filter-group price-filter"><legend>Максимальная цена</legend><div class="range-values"><span>300 ₽</span><span id="max-price-label">5 000 ₽</span></div><input id="price-range" type="range" min="300" max="5000" step="100" value="5000" aria-label="Максимальная цена"></fieldset>
+          <fieldset class="filter-group"><legend>Полив</legend><label><input type="checkbox" name="water" value="Редкий">Редкий</label><label><input type="checkbox" name="water" value="Умеренный">Умеренный</label><label><input type="checkbox" name="water" value="Частый">Частый</label></fieldset>
+        </aside>
+        <div class="products-area"><div class="products-toolbar"><p id="results-count" aria-live="polite">Найдено растений: 9</p><select id="sort-select" aria-label="Сортировка"><option value="popular">Сначала популярные</option><option value="price-asc">Сначала дешевле</option><option value="price-desc">Сначала дороже</option><option value="name">По названию</option></select></div><div class="products-grid" id="products-grid"></div><p class="empty-state" id="empty-state" hidden>Ничего не найдено. Попробуйте изменить фильтры.</p></div>
+      </div>
+    </section>
+
+    <section class="care-section" id="care">
+      <div class="care-inner section-wrap">
+        <div class="care-art"><div class="care-blob"></div><div class="care-sticker">a little<br>care goes<br>a long way</div><svg viewBox="0 0 360 360" aria-hidden="true"><path d="M180 300Q165 180 80 70M180 300Q190 150 200 45M180 300Q235 165 300 95" stroke="#416c4a" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M80 70C20 45 15 125 90 170C125 130 115 90 80 70Z" fill="#6f9d70"/><path d="M200 45C130 85 145 160 200 195C255 145 250 80 200 45Z" fill="#91b58b"/><path d="M300 95C230 70 220 145 230 190C285 190 320 145 300 95Z" fill="#5e8d64"/><g transform="translate(-40 0)"><path d="M180 285H260L250 345Q220 360 190 345Z" fill="#d58f79"/><path d="M172 278H268V293H172Z" fill="#bd7868"/></g></svg></div>
+        <div class="care-copy"><div class="section-kicker">НЕБОЛЬШИЕ ПОДСКАЗКИ</div><h2>Растить —<br><em>это просто</em></h2><p>Три маленьких правила, которые помогут растениям чувствовать себя дома так же хорошо, как и вам.</p>
+          <div class="care-tips"><div><span>01</span><section><h3>Наблюдайте за светом</h3><p>У каждого растения свои предпочтения: от яркого солнца до уютной полутени.</p></section></div><div><span>02</span><section><h3>Не переливайте</h3><p>Перед поливом проверьте почву пальцем — верхний слой часто подскажет, пора ли.</p></section></div><div><span>03</span><section><h3>Дайте время</h3><p>Растения любят стабильность. Не переставляйте горшок слишком часто.</p></section></div></div>
+          <a class="dark-link" href="#catalog">Подобрать неприхотливое растение ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section section-wrap" id="reviews">
+      <div class="section-kicker">ТЁПЛЫЕ СЛОВА</div><div class="section-heading"><h2>Растём <em>вместе</em></h2><p>Истории тех, у кого уже появился свой зелёный уголок.</p></div>
+      <div class="reviews-grid"><article class="review-card"><div class="stars">★★★★★</div><p>«Наконец-то у меня получилось подружиться с растениями! Монстера прекрасно вписалась в интерьер, а инструкция по уходу очень помогла».</p><div class="review-author"><span class="author-avatar">А</span><span><b>Алина</b><small>Покупательница</small></span><span class="review-leaf">✿</span></div></article><article class="review-card review-highlight"><div class="stars">★★★★★</div><p>«Очень бережная упаковка и красивые растения. Заказала фикус в подарок маме, теперь планируем озеленить всю квартиру».</p><div class="review-author"><span class="author-avatar peach">М</span><span><b>Мария</b><small>Покупательница</small></span><span class="review-leaf">✿</span></div></article><article class="review-card"><div class="stars">★★★★★</div><p>«Понравилось, что можно подобрать растение по освещению и сложности ухода. Для новичка это идеальный вариант».</p><div class="review-author"><span class="author-avatar lilac">Е</span><span><b>Екатерина</b><small>Покупательница</small></span><span class="review-leaf">✿</span></div></article></div>
+    </section>
+
+    <section class="newsletter section-wrap">
+      <div><div class="section-kicker">ПИСЬМА С ЗАБОТОЙ</div><h2>Немного зелени<br><em>в вашей почте</em></h2><p>Делимся советами по уходу, новинками и маленькими поводами улыбнуться.</p></div>
+      <form class="newsletter-form" id="newsletter-form"><label for="email-input">Ваш e-mail</label><div class="email-row"><input id="email-input" type="email" placeholder="hello@example.com" required><button type="submit" aria-label="Подписаться">↗</button></div><small>Нажимая на кнопку, вы соглашаетесь получать письма от «Листвы».</small><p class="form-message" id="form-message" aria-live="polite"></p></form>
+      <span class="newsletter-flower">✿</span>
+    </section>
+  </main>
+
+  <footer id="contacts"><div class="footer-main"><a class="footer-logo" href="#home">лист<span>ва.</span></a><p>Растения для вашего пространства ♡</p><nav><a href="#benefits">О нас</a><a href="#catalog">Каталог</a><a href="#care">Уход</a></nav><div class="footer-contact"><b>Остались вопросы?</b><a href="mailto:hello@listva.example">hello@listva.example</a></div></div><div class="footer-bottom"><span>© 2026 Листва. Учебный проект.</span><span>Сделано с заботой о природе ✿</span><a href="#home">Наверх ↑</a></div></footer>
+
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Корзина" aria-modal="true" role="dialog" aria-hidden="true">
+    <div class="cart-header">
+      <div><p class="section-kicker">ВАШ ЗЕЛЁНЫЙ ВЫБОР</p><h2>Корзина <span id="cart-items-count">0</span></h2></div>
+      <button class="cart-close" id="close-cart" aria-label="Закрыть корзину">×</button>
+    </div>
+    <div class="cart-content" id="cart-content"></div>
+    <div class="cart-footer" id="cart-footer" hidden>
+      <div class="cart-total"><span>Итого</span><strong id="cart-total">0 ₽</strong></div>
+      <button class="checkout-button" id="checkout-button">Перейти к оформлению <span>↗</span></button>
+      <p>Доставка и детали заказа обсуждаются при оформлении.</p>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
